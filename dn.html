@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Login Page</title>
+    <style>
+      body {
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf4VmYhNT1crHIYkCpI2VV_vo6G51TH9bqqLchjzU71A&s=10");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .container {
+        background: white;
+        padding: 30px;
+        width: 300px;
+        border-radius: 10px;
+        box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        text-align: center;
+        color: cornflowerblue;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      input {
+        width: 93%;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid wheat;
+        border-radius: 5px;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        background: cornflowerblue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Study</h1>
+      <h2>Đăng Nhập</h2>
+
+      <form>
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Mật khẩu" required />
+        <button type="submit" id="Login-btn">Đăng Nhập</button>
+      </form>
+
+      <p>Chưa có tài khoản? <a href="dk.html">Đăng Kí</a></p>
+    </div>
+    <script type="module" src="js/dn.js"></script>
+  </body>
+</html>

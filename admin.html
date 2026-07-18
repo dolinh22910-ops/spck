@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Admin Page</title>
+    <link rel="stylesheet" href="css/admin.css" />
+  </head>
+  <body>
+    <div class="admin-container">
+      <div class="sidebar">
+        <div class="title">ADMIN</div>
+        <div class="card-item" onclick="goToType('board')">
+          <p>📊 Dashboard</p>
+        </div>
+        <div class="card-item" onclick="goToType('product')">
+          <p>📦 Sản phẩm</p>
+        </div>
+        <div class="card-item" onclick="goToType('shop')">
+          <p>🛒 Đơn hàng</p>
+        </div>
+        <div class="card-item" onclick="goToType('user')">
+          <p>👥 Người dùng</p>
+        </div>
+        <div class="card-item" onclick="window.location.href = 'main.html'">
+          <p>Trang chủ</p>
+        </div>
+      </div>
+
+      <div id="content">
+        <p id="text-content"></p>
+      </div>
+    </div>
+
+    <script src="js/admin.js"></script>
+  </body>
+</html>

@@ -1,0 +1,63 @@
+h1 {
+  text-align: center;
+  margin: 20px 0;
+}
+
+.back-btn {
+  display: inline-block;
+  margin-bottom: 20px;
+  text-decoration: none;
+  color: #1976d2;
+  font-size: 18px;
+}
+
+#product {
+  width: 400px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+#product img {
+  width: 200px;
+  display: block;
+  margin: auto;
+}
+
+#product h2 {
+  text-align: center;
+}
+
+#checkoutForm {
+  width: 400px;
+  margin: 20px auto;
+  background: white;
+  padding: 20px;
+  border-radius: 10px;
+
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+#checkoutForm input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+#checkoutForm button {
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+
+  background: cornflowerblue;
+  color: white;
+
+  cursor: pointer;
+}
+
+#checkoutForm button:hover {
+  background: blue;
+}

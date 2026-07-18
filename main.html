@@ -1,0 +1,143 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Home Page Study</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- NAVBAR -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+      <div class="container">
+        <div class="d-flex align-items-center">
+          <i
+            class="fa-solid fa-book"
+            style="color: cornflowerblue; margin-right: 10px"
+          ></i>
+          <a class="navbar-brand" href="main.html">Study</a>
+        </div>
+        <button
+          class="navbar-toggler"
+          type="button"
+          data-bs-toggle="collapse"
+          data-bs-target="#navbarNav"
+        >
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+            <li class="nav-item">
+              <a class="nav-link active" href="main.html">Trang chủ</a>
+            </li>
+            <li class="nav-item" id="nav-register">
+              <a class="nav-link" href="dk.html">Đăng kí</a>
+            </li>
+            <li class="nav-item" id="nav-login">
+              <a class="nav-link" href="dn.html">Đăng nhập</a>
+            </li>
+            <li class="nav-item" id="nav-shop" style="display: none">
+              <a class="nav-link" href="book.html">Mua hàng</a>
+            </li>
+            <li class="nav-item" id="nav-cart" style="display: none">
+              <a class="nav-link" href="cart.html">Giỏ hàng</a>
+            </li>
+          </ul>
+        </div>
+        <div class="menu-container">
+          <button class="menu-btn"><i class="fa-solid fa-bars"></i></button>
+          <div class="dropdown-menu">
+            <button onclick="admin()">Admin</button>
+            <button onclick="logout()">Đăng Xuất</button>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- BANNER -->
+    <div class="simple-banner text-center py-5 mb-4">
+      <div class="container">
+        <h1 class="display-4">Chào mừng đến với Study</h1>
+        <p class="lead">Giải bài tập thông qua AI</p>
+      </div>
+    </div>
+
+    <!-- MAIN -->
+    <div class="grid">
+      <div class="card" onclick="goToSubject('toan')">
+        <h3>📘 Toán</h3>
+        <p>Giải toán bằng cách liệt kê các bước giải chi tiết</p>
+      </div>
+
+      <div class="card" onclick="goToSubject('ly')">
+        <h3>🧪 Vật Lý</h3>
+        <p>Giải bài tập vật lý dễ dàng</p>
+      </div>
+
+      <div class="card" onclick="goToSubject('hoa')">
+        <h3>⚗️ Hóa Học</h3>
+        <p>Sử dụng AI giúp bài tập hóa trở nên đơn giản hơn</p>
+      </div>
+
+      <div class="card" onclick="goToSubject('sinh')">
+        <h3>🧬 Sinh Học</h3>
+        <p>Giải bài tập và các câu hỏi kiến thức</p>
+      </div>
+
+      <div class="card" onclick="goToSubject('su')">
+        <h3>📜 Lịch Sử</h3>
+        <p>Hỗ trợ phân tích và giải đáp các câu hỏi lịch sử chi tiết</p>
+      </div>
+
+      <div class="card" onclick="goToSubject('dia')">
+        <h3>🌍 Địa Lý</h3>
+        <p>Học tốt địa lý với AI, khám phá thế giới</p>
+      </div>
+
+      <div class="card" onclick="goToSubject('anh')">
+        <h3>📚 Tiếng Anh</h3>
+        <p>Giải tất cả bài tập trắc nghiệm và ngữ pháp Tiếng Anh</p>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer mt-5 py-4 bg-dark text-white">
+      <div class="container">
+        <div class="row">
+          <div class="col-md-4 mb-3">
+            <h3>Study</h3>
+            <p>Nơi để học tập thoải mái!</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h4>Liên hệ</h4>
+            <p>Email: dolinh22910@gmail.com</p>
+            <p>Địa chỉ: Hồ Chí Minh, Việt Nam</p>
+          </div>
+          <div class="col-md-4 mb-3">
+            <h4>Kết nối</h4>
+            <div class="social-icons fs-3">
+              <a href="javascript:void(0)" class="text-white me-3">
+                <i class="fa-brands fa-facebook"></i>
+              </a>
+              <a href="javascript:void(0)" class="text-white">
+                <i class="fa-brands fa-youtube"></i>
+              </a>
+            </div>
+          </div>
+        </div>
+        <hr />
+        <div class="text-center">© 2026 Study. All rights reserved.</div>
+      </div>
+    </footer>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>

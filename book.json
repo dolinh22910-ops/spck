@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Sổ tay kiến thức và dạng toán",
+    "type": "Lớp 6",
+    "subject": "toán",
+    "price": 120000,
+    "image": "https://cdn1.fahasa.com/media/catalog/product/b/_/b_a-in-takenote-s_-tay-kt-v_-d_ng-to_n-6.jpg"
+  },
+  {
+    "id": 2,
+    "title": "Trọng tâm kiến thức tiếng anh",
+    "type": "Lớp 6",
+    "subject": "anh",
+    "price": 125000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRTLxmaL_e-hL0zbQRK7W2hKMDnSrp6FkXAciHo3FNuQ&s=10"
+  },
+  {
+    "id": 3,
+    "title": "Trọng tâm kiến thức tiếng việt",
+    "type": "Lớp 6",
+    "subject": "văn",
+    "price": 110000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR01vosaW-5-W52Dcg7DDw8e_lKcgASS0SGvz13U9OnmQ&s=10"
+  },
+  {
+    "id": 4,
+    "title": "Làm chủ kiến thức toán bằng sơ đồ tư duy",
+    "type": "Lớp 7",
+    "subject": "toán",
+    "price": 127000,
+    "image": "https://bizweb.dktcdn.net/thumb/grande/100/567/082/products/8935246936184.jpg?v=1746804458990"
+  },
+  {
+    "id": 5,
+    "title": "Bài tập bổ trợ tiếng anh",
+    "type": "Lớp 7",
+    "subject": "anh",
+    "price": 116000,
+    "image": "https://sachhoc.com/image/cache/catalog/Sachtienganh/Luyen-thi/lop6-9/Bai-tap-bo-tro-tieng-anh-7-global-success-500x554.jpg"
+  },
+  {
+    "id": 6,
+    "title": "Hướng dẫn học và làm bài tập ngữ văn",
+    "type": "Lớp 7",
+    "subject": "văn",
+    "price": 122000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQeY3WRKZQcm5Vy7dENuZSQj2uNc4OUa0EEi_ldr1qIxA&s=10"
+  },
+  {
+    "id": 7,
+    "title": "Sổ tay kiến thức toán văn anh",
+    "type": "Lớp 8",
+    "subject": "toán,văn,anh",
+    "price": 130000,
+    "image": "https://cdn1.fahasa.com/media/catalog/product/8/9/8935246940006.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Trọng tâm kiến thức và bài tập tiếng anh",
+    "type": "Lớp 8",
+    "subject": "anh",
+    "price": 135000,
+    "image": "https://bizweb.dktcdn.net/100/567/082/products/8935227357229.jpg?v=1746802997143"
+  },
+  {
+    "id": 9,
+    "title": "Bài tập cơ bản và nâng cao toán phần đại số",
+    "type": "Lớp 8",
+    "subject": "toán",
+    "price": 115000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS2KzCdZ4ZQVXI_rAQdSm822HqvpfBFf4yFz8DQhOOg4w&s=10"
+  },
+  {
+    "id": 10,
+    "title": "Ôn tập - củng cố kiến thức toán ",
+    "type": "Lớp 9",
+    "subject": "toán",
+    "price": 125000,
+    "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTumC8K9duJnlmQfmHQ3qQTuT6pCRX8Vh_MPrLhaWO0gA&s=10"
+  },
+  {
+    "id": 11,
+    "title": "Vở thực hành ngữ văn",
+    "type": "Lớp 9",
+    "subject": "văn",
+    "price": 110000,
+    "image": "https://bizweb.dktcdn.net/thumb/1024x1024/100/567/082/products/9786040421289.jpg?v=1746803426130"
+  },
+  {
+    "id": 12,
+    "title": "Ôn tập kiểm tra tiếng anh",
+    "type": "Lớp 9",
+    "subject": "anh",
+    "price": 120000,
+    "image": "https://static3.tusach.vn/images/on-tap-va-kiem-tra-tieng-anh-9-1.jpg"
+  }
+]

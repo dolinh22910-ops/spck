@@ -1,0 +1,19 @@
+body {
+    background-color: #F8F9FA;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#subject-title {
+    color: #4A90E2;
+    font-weight: bold;
+}
+
+.card {
+    border-radius: 16px;
+    border: none;
+}
+
+#answer {
+    border-radius: 12px;
+    line-height: 1.6;
+}

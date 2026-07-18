@@ -1,0 +1,85 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Registration Page</title>
+    <style>
+      body {
+        background-image: url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSf4VmYhNT1crHIYkCpI2VV_vo6G51TH9bqqLchjzU71A&s=10");
+        background-size: cover;
+        background-position: center;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        height: 100vh;
+        margin: 0;
+      }
+
+      .container {
+        background: white;
+        padding: 30px;
+        width: 320px;
+        border-radius: 10px;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      }
+
+      h1 {
+        text-align: center;
+        color: cornflowerblue;
+        margin-top: 0;
+      }
+
+      h2 {
+        text-align: center;
+        margin-bottom: 20px;
+      }
+
+      input {
+        width: 100%;
+        box-sizing: border-box;
+        padding: 10px;
+        margin-bottom: 15px;
+        border: 1px solid wheat;
+        border-radius: 5px;
+      }
+
+      button {
+        width: 100%;
+        padding: 10px;
+        background: cornflowerblue;
+        color: white;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+
+      button:hover {
+        background: blue;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Study</h1>
+      <h2>Đăng Kí</h2>
+
+      <form>
+        <input type="text" id="text" placeholder="Tên" required />
+        <input type="email" id="email" placeholder="Email" required />
+        <input type="password" id="password" placeholder="Mật khẩu" required />
+        <input
+          type="password"
+          id="password1"
+          placeholder="Nhập lại mật khẩu"
+          required
+        />
+        <button type="submit" id="register-btn">Đăng Kí</button>
+      </form>
+
+      <p>Đã có tài khoản? <a href="dn.html">Đăng Nhập</a></p>
+    </div>
+    <script type="module" src="js/dk.js"></script>
+  </body>
+</html>
